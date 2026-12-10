@@ -44,14 +44,13 @@ title('magnitude spectrum');
 angle = atan(imag(Xk),real(Xk)) 
 subplot(3,1,3); 
 plot2d3(K1,angle);
+xlabel('frequency(Hz)'); 
+ylabel('Phase'); 
+title('Phase spectrum');
 ```
+
 **OUTPUT:**
 <img width="1600" height="854" alt="image" src="https://github.com/user-attachments/assets/acc581c4-db42-4a0a-ac3d-23584575f0d7" />
 
 **RESULT:**
 Thus, the Discrete Fourier Transform and Fast Fourier Transform of the given sequence was obtained and its magnitude and phase spectrum were plotted.
-
-
-xlabel('frequency(Hz)'); 
-ylabel('Phase'); 
-title('Phase spectrum');
